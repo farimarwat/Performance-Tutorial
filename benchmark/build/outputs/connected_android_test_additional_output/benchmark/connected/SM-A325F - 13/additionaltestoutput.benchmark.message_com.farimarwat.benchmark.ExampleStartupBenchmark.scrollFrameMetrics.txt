@@ -1,0 +1,8 @@
+Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_scrollFrameMetrics
+frameCount           [min 660.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace),   [median 667.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace),   [max 675.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace)
+frameDurationCpuMs   P50   35.8,   P90   41.4,   P95   44.3,   P99   60.2
+frameOverrunMs       P50   39.0,   P90   47.2,   P95   50.7,   P99   67.7
+Traces: Iteration [0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace) [1](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace) [2](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace) [3](file://ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace) [4](file://ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace)

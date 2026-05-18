@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.farimarwat.benchmark-mergeBenchmarkResources-15:/values-hu/values-hu.xml",
+            "map": [
+                {
+                    "source": "/Users/farmanullah/.gradle/caches/9.3.1/transforms/1d92b181d0a43f2a36f5b599eb9754ea/transformed/core-1.9.0/res/values-hu/values-hu.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}

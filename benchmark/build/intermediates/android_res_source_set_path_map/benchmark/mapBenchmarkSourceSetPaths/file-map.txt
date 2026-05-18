@@ -1,0 +1,7 @@
+com.farimarwat.benchmark-pngs-0 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/build/generated/res/pngs/benchmark
+com.farimarwat.benchmark-updated_navigation_xml-1 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/build/generated/updated_navigation_xml/benchmark
+com.farimarwat.benchmark-packageBenchmarkResources-2 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/build/intermediates/incremental/benchmark/packageBenchmarkResources/merged.dir
+com.farimarwat.benchmark-packageBenchmarkResources-3 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/build/intermediates/incremental/benchmark/packageBenchmarkResources/stripped.dir
+com.farimarwat.benchmark-benchmark-4 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/build/intermediates/merged_res/benchmark/mergeBenchmarkResources
+com.farimarwat.benchmark-benchmark-5 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/src/benchmark/res
+com.farimarwat.benchmark-main-6 /Users/farmanullah/AndroidStudioProjects/PerformanceTutorial/benchmark/src/main/res

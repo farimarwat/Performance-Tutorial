@@ -1,0 +1,255 @@
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=
+com.farimarwat.benchmark.ExampleStartupBenchmark:
+INSTRUMENTATION_STATUS: test=scrollFrameMetrics
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: android.studio.display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_scrollFrameMetrics
+frameCount           [min 660.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace),   [median 667.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace),   [max 675.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace)
+frameDurationCpuMs   P50   35.8,   P90   41.4,   P95   44.3,   P99   60.2
+frameOverrunMs       P50   39.0,   P90   47.2,   P95   50.7,   P99   67.7
+Traces: Iteration [0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace) [1](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace) [2](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace) [3](file://ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace) [4](file://ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_scrollFrameMetrics
+frameCount           [min 660.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace),   [median 667.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace),   [max 675.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace)
+frameDurationCpuMs   P50   35.8,   P90   41.4,   P95   44.3,   P99   60.2
+frameOverrunMs       P50   39.0,   P90   47.2,   P95   50.7,   P99   67.7
+Traces: Iteration [0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace) [1](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace) [2](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace) [3](file://ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace) [4](file://ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_scrollFrameMetrics
+frameCount           [min 660.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace),   [median 667.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace),   [max 675.0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace)
+frameDurationCpuMs   P50   35.8,   P90   41.4,   P95   44.3,   P99   60.2
+frameOverrunMs       P50   39.0,   P90   47.2,   P95   50.7,   P99   67.7
+Traces: Iteration [0](file://ExampleStartupBenchmark_scrollFrameMetrics_iter000_2026-05-18-06-04-55.perfetto-trace) [1](file://ExampleStartupBenchmark_scrollFrameMetrics_iter001_2026-05-18-06-05-36.perfetto-trace) [2](file://ExampleStartupBenchmark_scrollFrameMetrics_iter002_2026-05-18-06-06-18.perfetto-trace) [3](file://ExampleStartupBenchmark_scrollFrameMetrics_iter003_2026-05-18-06-06-59.perfetto-trace) [4](file://ExampleStartupBenchmark_scrollFrameMetrics_iter004_2026-05-18-06-07-41.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: frame_count_median=667.0
+INSTRUMENTATION_STATUS: frame_count_min=660.0
+INSTRUMENTATION_STATUS: frame_count_stddev=6.418722614352485
+INSTRUMENTATION_STATUS: frame_duration_cpu_millis_p50=35.765423
+INSTRUMENTATION_STATUS: frame_duration_cpu_millis_p90=41.4383768
+INSTRUMENTATION_STATUS: frame_duration_cpu_millis_p95=44.270215799999995
+INSTRUMENTATION_STATUS: frame_duration_cpu_millis_p99=60.15169541
+INSTRUMENTATION_STATUS: frame_overrun_millis_p50=39.00548
+INSTRUMENTATION_STATUS: frame_overrun_millis_p90=47.214221800000004
+INSTRUMENTATION_STATUS: frame_overrun_millis_p95=50.735533049999994
+INSTRUMENTATION_STATUS: frame_overrun_millis_p99=67.70680358000001
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=scrollFrameMetrics
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startupHot
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: android.studio.display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupHot
+timeToInitialDisplayMs   [min 120.5](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace),   [median 136.1](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace),   [max 155.7](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace) [1](file://ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace) [3](file://ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace) [4](file://ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupHot
+timeToInitialDisplayMs   [min 120.5](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace),   [median 136.1](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace),   [max 155.7](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace) [1](file://ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace) [3](file://ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace) [4](file://ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupHot
+timeToInitialDisplayMs   [min 120.5](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace),   [median 136.1](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace),   [max 155.7](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace) [1](file://ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace) [3](file://ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace) [4](file://ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_median=136.1410385
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_min=120.456308
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_stddev=14.462974338227836
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=startupHot
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startupCold
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupCold_iter000_2026-05-18-06-09-06.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupCold_iter000_2026-05-18-06-09-06.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupCold_iter001_2026-05-18-06-09-15.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupCold_iter001_2026-05-18-06-09-15.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupCold_iter003_2026-05-18-06-09-33.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupCold_iter003_2026-05-18-06-09-33.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: android.studio.display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupCold
+timeToFullDisplayMs      [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+timeToInitialDisplayMs   [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupCold_iter000_2026-05-18-06-09-06.perfetto-trace) [1](file://ExampleStartupBenchmark_startupCold_iter001_2026-05-18-06-09-15.perfetto-trace) [2](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace) [3](file://ExampleStartupBenchmark_startupCold_iter003_2026-05-18-06-09-33.perfetto-trace) [4](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupCold
+timeToFullDisplayMs      [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+timeToInitialDisplayMs   [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupCold_iter000_2026-05-18-06-09-06.perfetto-trace) [1](file://ExampleStartupBenchmark_startupCold_iter001_2026-05-18-06-09-15.perfetto-trace) [2](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace) [3](file://ExampleStartupBenchmark_startupCold_iter003_2026-05-18-06-09-33.perfetto-trace) [4](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupCold
+timeToFullDisplayMs      [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+timeToInitialDisplayMs   [min 1,554.8](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace),   [median 1,697.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace),   [max 1,967.5](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupCold_iter000_2026-05-18-06-09-06.perfetto-trace) [1](file://ExampleStartupBenchmark_startupCold_iter001_2026-05-18-06-09-15.perfetto-trace) [2](file://ExampleStartupBenchmark_startupCold_iter002_2026-05-18-06-09-25.perfetto-trace) [3](file://ExampleStartupBenchmark_startupCold_iter003_2026-05-18-06-09-33.perfetto-trace) [4](file://ExampleStartupBenchmark_startupCold_iter004_2026-05-18-06-09-42.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: time_to_full_display_millis_median=1697.469539
+INSTRUMENTATION_STATUS: time_to_full_display_millis_min=1554.779769
+INSTRUMENTATION_STATUS: time_to_full_display_millis_stddev=156.88639898387842
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_median=1697.469539
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_min=1554.779769
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_stddev=156.88639898387842
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=startupCold
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startupWarm
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupWarm_iter001_2026-05-18-06-26-25.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupWarm_iter001_2026-05-18-06-26-25.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupWarm_iter003_2026-05-18-06-26-40.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupWarm_iter003_2026-05-18-06-26-40.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: additionalTestOutputFile_ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output/ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: android.studio.display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupWarm
+timeToFullDisplayMs      [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+timeToInitialDisplayMs   [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace) [1](file://ExampleStartupBenchmark_startupWarm_iter001_2026-05-18-06-26-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace) [3](file://ExampleStartupBenchmark_startupWarm_iter003_2026-05-18-06-26-40.perfetto-trace) [4](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupWarm
+timeToFullDisplayMs      [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+timeToInitialDisplayMs   [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace) [1](file://ExampleStartupBenchmark_startupWarm_iter001_2026-05-18-06-26-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace) [3](file://ExampleStartupBenchmark_startupWarm_iter003_2026-05-18-06-26-40.perfetto-trace) [4](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v2display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark=Delay to await runtime image flush
+Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
+
+ExampleStartupBenchmark_startupWarm
+timeToFullDisplayMs      [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+timeToInitialDisplayMs   [min 1,783.8](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace),   [median 1,802.7](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace),   [max 2,228.4](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace)
+Traces: Iteration [0](file://ExampleStartupBenchmark_startupWarm_iter000_2026-05-18-06-26-17.perfetto-trace) [1](file://ExampleStartupBenchmark_startupWarm_iter001_2026-05-18-06-26-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupWarm_iter002_2026-05-18-06-26-33.perfetto-trace) [3](file://ExampleStartupBenchmark_startupWarm_iter003_2026-05-18-06-26-40.perfetto-trace) [4](file://ExampleStartupBenchmark_startupWarm_iter004_2026-05-18-06-26-46.perfetto-trace)
+
+INSTRUMENTATION_STATUS: android.studio.v3display.benchmark.outputDirPath=/sdcard/Android/media/com.farimarwat.benchmark/additional_test_output
+INSTRUMENTATION_STATUS: time_to_full_display_millis_median=1802.680539
+INSTRUMENTATION_STATUS: time_to_full_display_millis_min=1783.843154
+INSTRUMENTATION_STATUS: time_to_full_display_millis_stddev=188.60413710721903
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_median=1802.680539
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_min=1783.843154
+INSTRUMENTATION_STATUS: time_to_initial_display_millis_stddev=188.60413710721903
+INSTRUMENTATION_STATUS_CODE: 2
+INSTRUMENTATION_STATUS: class=com.farimarwat.benchmark.ExampleStartupBenchmark
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=4
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=startupWarm
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 1,378.99
+
+OK (4 tests)
+
+
+INSTRUMENTATION_CODE: -1
+
