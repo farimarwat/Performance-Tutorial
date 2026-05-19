@@ -53,7 +53,6 @@ class MainActivity : AppCompatActivity() {
             val elapsed = SystemClock.elapsedRealtime() - startTime
 
             // Hide loading, show RecyclerView
-            findViewById<TextView>(R.id.tv_loading).visibility = View.GONE
             recyclerView.visibility = View.VISIBLE
             recyclerView.adapter = HeavyItemAdapter(items)
 
