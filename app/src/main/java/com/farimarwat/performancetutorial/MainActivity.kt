@@ -2,13 +2,19 @@ package com.farimarwat.performancetutorial
 
 import android.os.Bundle
 import android.os.SystemClock
+import android.view.View
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class MainActivity : AppCompatActivity() {
 
@@ -23,43 +29,43 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        // ============================================================
-        // BAD PRACTICE: All heavy work happens synchronously in onCreate
-        // This blocks the main thread and delays the first frame.
-        // ============================================================
+        val recyclerView = findViewById<RecyclerView>(R.id.rv_items)
+        recyclerView.layoutManager = LinearLayoutManager(this)
 
         val startTime = SystemClock.elapsedRealtime()
 
-        // Bottleneck 1: Generate data on main thread
-        val items = DataGenerator.generateHeavyItems()
+        // All heavy work moves to background threads
+        lifecycleScope.launch {
+            val itemsDeferred = async(Dispatchers.IO) {
+                DataGenerator.generateHeavyItems()
+            }
+            val configDeferred = async(Dispatchers.IO) {
+                parseConfig()
+            }
+            val diskDeferred = async(Dispatchers.IO) {
+                simulateDiskIO()
+            }
 
-        // Bottleneck 2: Additional disk I/O simulation
-        simulateDiskIO()
+            val items = itemsDeferred.await()
+            val config = configDeferred.await()
+            diskDeferred.await()
 
-        // Bottleneck 3: Synchronous "config" parsing
-        val config = parseConfig()
+            val elapsed = SystemClock.elapsedRealtime() - startTime
 
-        val elapsed = SystemClock.elapsedRealtime() - startTime
+            // Hide loading, show RecyclerView
+            findViewById<TextView>(R.id.tv_loading).visibility = View.GONE
+            recyclerView.visibility = View.VISIBLE
+            recyclerView.adapter = HeavyItemAdapter(items)
 
-        // Setup RecyclerView
-        val recyclerView = findViewById<RecyclerView>(R.id.rv_items)
-        recyclerView.layoutManager = LinearLayoutManager(this)
-        recyclerView.adapter = HeavyItemAdapter(items)
+            findViewById<TextView>(R.id.tv_item_count).text = "${items.size} items"
+            findViewById<TextView>(R.id.tv_load_time).text =
+                "✓ Loaded in ${elapsed}ms off main thread (config: $config)"
 
-        // Show load time to the user
-        findViewById<TextView>(R.id.tv_item_count).text = "${items.size} items"
-        findViewById<TextView>(R.id.tv_load_time).text =
-            "⚠ Loaded in ${elapsed}ms on main thread (config: $config)"
-
-        // Signal that content is fully drawn (needed for timeToFullDisplayMs)
-        reportFullyDrawn()
+            reportFullyDrawn()
+        }
     }
 
-    /**
-     * BAD: Simulates reading a large file from disk on the main thread.
-     */
     private fun simulateDiskIO() {
-        // Write a temp file and read it back — blocking I/O on main thread
         val file = filesDir.resolve("temp_data.txt")
         val sb = StringBuilder()
         repeat(10_000) {
@@ -67,22 +73,17 @@ class MainActivity : AppCompatActivity() {
         }
         file.writeText(sb.toString())
         val content = file.readText()
-        // Parse each line
         content.lines().forEach { line ->
             line.split(":").map { it.trim() }
         }
         file.delete()
     }
 
-    /**
-     * BAD: Simulates parsing a config with unnecessary computation.
-     */
     private fun parseConfig(): String {
         val map = mutableMapOf<String, String>()
         repeat(1000) {
             map["key_$it"] = "value_$it".repeat(10)
         }
-        // Sort all entries by value length (pointless but expensive)
         val sorted = map.entries.sortedByDescending { it.value.length }
         return "keys=${sorted.size}"
     }

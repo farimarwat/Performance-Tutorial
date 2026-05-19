@@ -74,15 +74,14 @@ class ExampleStartupBenchmark {
         setupBlock = {
             pressHome()
             startActivityAndWait()
-            // Wait for list to be populated before measuring scroll
-            val recycler = By.res(packageName, "rv_items")
-            device.wait(Until.hasObject(recycler), 10_000)
+
+            // Wait for data to load (loading text disappears, items appear)
+            device.wait(Until.hasObject(By.res(packageName, "tv_title")), 15_000)
+            Thread.sleep(500)
         }
     ) {
-        // Only this block is measured for frame timing
         val recycler = device.findObject(By.res(packageName, "rv_items"))
         recycler.setGestureMargin(device.displayWidth / 5)
-
         repeat(3) {
             recycler.scroll(Direction.DOWN, 2.0f)
             Thread.sleep(300)
