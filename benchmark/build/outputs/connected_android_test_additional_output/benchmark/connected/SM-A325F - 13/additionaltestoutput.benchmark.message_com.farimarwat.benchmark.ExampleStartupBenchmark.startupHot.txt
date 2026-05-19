@@ -1,6 +1,0 @@
-Delay to await runtime image flush
-Unable to clear Runtime Image, subsequent launches/iterations may exhibit faster startup than production due to accelerated class loading.
-
-ExampleStartupBenchmark_startupHot
-timeToInitialDisplayMs   [min 120.5](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace),   [median 136.1](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace),   [max 155.7](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace)
-Traces: Iteration [0](file://ExampleStartupBenchmark_startupHot_iter000_2026-05-18-06-08-19.perfetto-trace) [1](file://ExampleStartupBenchmark_startupHot_iter001_2026-05-18-06-08-25.perfetto-trace) [2](file://ExampleStartupBenchmark_startupHot_iter002_2026-05-18-06-08-31.perfetto-trace) [3](file://ExampleStartupBenchmark_startupHot_iter003_2026-05-18-06-08-36.perfetto-trace) [4](file://ExampleStartupBenchmark_startupHot_iter004_2026-05-18-06-08-42.perfetto-trace)
