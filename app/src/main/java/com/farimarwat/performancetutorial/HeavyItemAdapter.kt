@@ -11,13 +11,13 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.farimarwat.performancetutorial.model.HeavyItem
-import java.text.SimpleDateFormat
-import java.util.Date
-import java.util.Locale
 
 class HeavyItemAdapter(
     private val items: List<HeavyItem>
 ) : RecyclerView.Adapter<HeavyItemAdapter.HeavyViewHolder>() {
+
+    // Bitmap cache — generated once per id, reused on scroll back
+    private val bitmapCache = mutableMapOf<Int, Bitmap>()
 
     inner class HeavyViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val ivIcon: ImageView = view.findViewById(R.id.iv_icon)
@@ -36,44 +36,25 @@ class HeavyItemAdapter(
     override fun onBindViewHolder(holder: HeavyViewHolder, position: Int) {
         val item = items[position]
 
-        // --- BAD: Generate a bitmap on every bind ---
-        val bitmap = generateColorBitmap(item.id)
+        // Cached bitmap
+        val bitmap = bitmapCache.getOrPut(item.id) { generateColorBitmap(item.id) }
         holder.ivIcon.setImageBitmap(bitmap)
 
-        // --- BAD: Expensive string manipulation in bind ---
-        holder.tvTitle.text = item.title
-            .split("-")
-            .joinToString(" ") { it.replaceFirstChar { c -> c.uppercase() } }
-
+        // Everything pre-formatted — just assign
+        holder.tvTitle.text = item.formattedTitle
         holder.tvDescription.text = item.description
-
-        // --- BAD: Create new SimpleDateFormat on every bind ---
-        val sdf = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.getDefault())
-        holder.tvTimestamp.text = sdf.format(Date(item.timestamp))
-
-        // --- BAD: Truncate hash with regex on every bind ---
-        holder.tvHash.text = "Hash: ${item.computedHash.replace(Regex("(.{8}).*"), "$1…")}"
-
-        // --- BAD: Measure text width for no reason ---
-        val paint = Paint()
-        paint.textSize = holder.tvTitle.textSize
-        val measuredWidth = paint.measureText(holder.tvTitle.text.toString())
-        // unused but wastes CPU cycles
+        holder.tvTimestamp.text = item.formattedTimestamp
+        holder.tvHash.text = item.formattedHash
     }
 
     override fun getItemCount(): Int = items.size
 
-    /**
-     * BAD: Creates a 200x200 bitmap with canvas drawing on every bind.
-     * In production, use an image loading library with caching (Glide/Coil).
-     */
     private fun generateColorBitmap(seed: Int): Bitmap {
         val size = 200
         val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
         val paint = Paint()
 
-        // Draw multiple circles to waste cycles
         for (i in 0 until 20) {
             paint.color = Color.rgb(
                 (seed * 17 + i * 31) % 256,

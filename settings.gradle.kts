@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Performance Tutorial"
 include(":app")
+include(":benchmark")

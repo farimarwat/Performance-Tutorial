@@ -4,15 +4,16 @@ import com.farimarwat.performancetutorial.model.HeavyItem
 import org.json.JSONArray
 import org.json.JSONObject
 import java.security.MessageDigest
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 object DataGenerator {
 
-    /**
-     * BAD PRACTICE: Generates 500 items with expensive operations
-     * on the main thread. This blocks the UI and delays startup.
-     */
     fun generateHeavyItems(): List<HeavyItem> {
         val items = mutableListOf<HeavyItem>()
+        val dateFormatter = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.getDefault())
+        val hashTruncateRegex = Regex("(.{8}).*")
 
         // --- Bottleneck 1: Build a large JSON string manually ---
         val jsonArray = JSONArray()
@@ -33,9 +34,15 @@ object DataGenerator {
             val obj = parsed.getJSONObject(i)
             val title = obj.getString("title")
             val description = obj.getString("description")
+            val timestamp = obj.getLong("timestamp")
 
             // --- Bottleneck 3: SHA-256 hash for each item ---
             val hash = computeSHA256("$title-$description-$i")
+
+            // Pre-format everything here — adapter does zero computation
+            val formattedTitle = title
+                .split("-")
+                .joinToString(" ") { it.replaceFirstChar { c -> c.uppercase() } }
 
             items.add(
                 HeavyItem(
@@ -43,12 +50,15 @@ object DataGenerator {
                     title = title,
                     description = description,
                     computedHash = hash,
-                    timestamp = obj.getLong("timestamp")
+                    timestamp = timestamp,
+                    formattedTitle = formattedTitle,
+                    formattedTimestamp = dateFormatter.format(Date(timestamp)),
+                    formattedHash = "Hash: ${hash.replace(hashTruncateRegex, "$1…")}"
                 )
             )
         }
 
-        // --- Bottleneck 4: Sort by hash (expensive string comparison x500) ---
+        // --- Bottleneck 4: Sort by hash ---
         items.sortBy { it.computedHash }
 
         // --- Bottleneck 5: Redundant re-processing ---
@@ -63,7 +73,6 @@ object DataGenerator {
 
     private fun buildLongTitle(index: Int): String {
         val sb = StringBuilder()
-        // Deliberately wasteful string building
         repeat(50) {
             sb.append("Performance-Test-$index-")
         }
@@ -79,7 +88,6 @@ object DataGenerator {
     }
 
     private fun computeSHA256(input: String): String {
-        // Heavy crypto operation repeated 10 times per item
         var result = input
         repeat(10) {
             val digest = MessageDigest.getInstance("SHA-256")
